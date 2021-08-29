@@ -7,6 +7,7 @@ DataTypes :
 * * List -  
 * * Set -
 * * Dictionary(Map) - 
+* * Tuple - 
 * set - no duplicates allowed 
 * mapping - map and reduce 
 
