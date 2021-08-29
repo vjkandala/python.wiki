@@ -7,7 +7,7 @@ DataTypes :
 * * List -  
 * * Set -
 * * Dictionary(Map) - 
-* * Tuple - Immutable, Maintains insertion order and cannot be modified
+* * Tuple - Immutable, Maintains insertion order, allows duplicate types, add different types and cannot be modified
 * set - no duplicates allowed 
 * mapping - map and reduce 
 
