@@ -11,3 +11,5 @@ DataTypes :
 * mapping - map and reduce 
 
 * String - "ABC" - Single Line """ABC"""" - Double Line
+* String slicing - s[0:3] - Display from 0 -3 characters 
+* String slicing - s[:8] - Displays from 0-8 characters 
