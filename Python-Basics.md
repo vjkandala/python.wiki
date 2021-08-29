@@ -4,10 +4,11 @@ DataTypes :
 * None Type - object does not contain any value 
 * Numeric type - int,float, complex
 * sequence type - its like array - sequence of other datatypes - str,list,tuple,range
-* * List -  
+* * List -  ex : a['s1','s2']
 * * Set -
 * * Dictionary(Map) - 
 * * Tuple - Immutable, Maintains insertion order, allows duplicate types, add different types and cannot be modified
+* * ex : a('s1','s2')
 * set - no duplicates allowed 
 * mapping - map and reduce 
 
