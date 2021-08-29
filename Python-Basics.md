@@ -10,4 +10,4 @@ DataTypes :
 * set - no duplicates allowed 
 * mapping - map and reduce 
 
-* String - "ABC" - Single Line """ABC""""
+* String - "ABC" - Single Line """ABC"""" - Double Line
