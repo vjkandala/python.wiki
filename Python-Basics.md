@@ -9,3 +9,5 @@ DataTypes :
 * * Dictionary(Map) - 
 * set - no duplicates allowed 
 * mapping - map and reduce 
+
+* String - "ABC" - Single Line """ABC""""
