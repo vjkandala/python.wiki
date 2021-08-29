@@ -1,0 +1,11 @@
+Python - Bharat Thippireddy - udemy 
+
+DataTypes : 
+* None Type - object does not contain any value 
+* Numeric type - int,float, complex
+* sequence type - its like array - sequence of other datatypes - str,list,tuple,range
+* * List -  
+* * Set -
+* * Dictionary - 
+* set - no duplicates allowed 
+* mapping - map and reduce 
