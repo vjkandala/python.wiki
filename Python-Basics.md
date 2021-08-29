@@ -8,7 +8,7 @@ DataTypes :
 * * Set -
 * * Dictionary(Map) - 
 * * Tuple - Immutable, Maintains insertion order, allows duplicate types, add different types and cannot be modified
-* * ex : a('s1','s2')
+* * ex : a=(1,2,3,4) or a=1, - comma is required
 * set - no duplicates allowed 
 * mapping - map and reduce 
 
