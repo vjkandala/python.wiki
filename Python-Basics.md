@@ -6,6 +6,6 @@ DataTypes :
 * sequence type - its like array - sequence of other datatypes - str,list,tuple,range
 * * List -  
 * * Set -
-* * Dictionary - 
+* * Dictionary(Map) - 
 * set - no duplicates allowed 
 * mapping - map and reduce 
